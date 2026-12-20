@@ -95,6 +95,13 @@ Tests use Node's built-in test runner (through `tsx`) and live in `test/`. The e
 browser-safe: no Node-only APIs such as `fs`, `Buffer` or `process` in `src/`. The build checks
 this, because it compiles `src/` without Node's types.
 
+[AGENTS.md](AGENTS.md) has the rules for changes, for people and AI agents alike.
+
+## Releasing
+
+Versions are published to npm by a GitHub workflow when a GitHub release is created, with
+trusted publishing and provenance. [RELEASING.md](RELEASING.md) has the steps.
+
 ## Licence
 
 [MIT](LICENSE). Copyright (c) 2026 CuriouserLabs. The licence does not cover the Kubetopia name
