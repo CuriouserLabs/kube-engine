@@ -20,9 +20,9 @@ import {
   rolloutDeployment,
   schedulingFailureMessage,
   terminatePod,
-} from "./engine";
-import { configMapToYaml, deploymentToYaml, envVarName, secretToYaml, serviceToYaml } from "./manifest";
-import type { Cluster, K8sPod, K8sService } from "./types";
+} from "./engine.js";
+import { configMapToYaml, deploymentToYaml, envVarName, secretToYaml, serviceToYaml } from "./manifest.js";
+import type { Cluster, K8sPod, K8sService } from "./types.js";
 
 /** Request to open the YAML editor modal (kubectl edit / apply -f). */
 export interface EditorRequest {

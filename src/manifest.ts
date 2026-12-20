@@ -8,8 +8,8 @@
 
 import { parseAllDocuments } from "yaml";
 import { stringify } from "yaml";
-import { addEvent, containerNameOf, rolloutDeployment } from "./engine";
-import type { Cluster, K8sConfigMap, K8sDeployment, K8sSecret, K8sService, KeyRef } from "./types";
+import { addEvent, containerNameOf, rolloutDeployment } from "./engine.js";
+import type { Cluster, K8sConfigMap, K8sDeployment, K8sSecret, K8sService, KeyRef } from "./types.js";
 
 export class ManifestError extends Error {}
 

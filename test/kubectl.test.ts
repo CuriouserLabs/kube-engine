@@ -1,8 +1,8 @@
 /** The kubectl console: parsing, output and the commands that change the cluster. */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { failNode, KUBECTL_HELP, parseArgs, podForLogs, runKubectl, tick } from "../src/index";
-import { cluster, ok, podRows, podsOf, ticks } from "./helpers";
+import { failNode, KUBECTL_HELP, parseArgs, podForLogs, runKubectl, tick } from "../src/index.js";
+import { cluster, ok, podRows, podsOf, ticks } from "./helpers.js";
 
 test("flags parse anywhere, with = or a space", () => {
   assert.deepEqual(parseArgs(["scale", "--replicas=3", "deployment/web"]), {

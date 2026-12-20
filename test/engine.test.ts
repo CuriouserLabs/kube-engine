@@ -12,8 +12,8 @@ import {
   serviceHealth,
   tick,
   UNKNOWN_AFTER,
-} from "../src/index";
-import { cluster, podsOf, ticks } from "./helpers";
+} from "../src/index.js";
+import { cluster, podsOf, ticks } from "./helpers.js";
 
 test("a healthy pod goes Pending, ContainerCreating, Running, then Ready", () => {
   const c = cluster({ deployments: { web: { replicas: 1 } } });

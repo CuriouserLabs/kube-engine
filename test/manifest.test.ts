@@ -1,8 +1,8 @@
 /** YAML apply and edit, with the API server's validation. */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applyYaml, deploymentToYaml, ManifestError, runKubectl, serviceHealth } from "../src/index";
-import { cluster, podsOf, ticks } from "./helpers";
+import { applyYaml, deploymentToYaml, ManifestError, runKubectl, serviceHealth } from "../src/index.js";
+import { cluster, podsOf, ticks } from "./helpers.js";
 
 const deployment = (extra = "") => `apiVersion: apps/v1
 kind: Deployment

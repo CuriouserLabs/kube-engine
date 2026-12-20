@@ -14,7 +14,7 @@ import type {
   K8sNode,
   K8sPod,
   KeyRef,
-} from "./types";
+} from "./types.js";
 
 /* ------------------------------------------------------------------ */
 /* Construction helpers (for building clusters in code)               */

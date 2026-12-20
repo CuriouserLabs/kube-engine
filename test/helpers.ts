@@ -9,7 +9,7 @@ import {
   type ImageInfo,
   type K8sDeployment,
   type K8sNode,
-} from "../src/index";
+} from "../src/index.js";
 
 export interface ClusterSpec {
   /** Worker nodes by name (a control-plane node is always added). */
