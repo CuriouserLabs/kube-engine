@@ -1,22 +1,40 @@
 {
   "name": "@curiouserlabs/kube-engine",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A tick-based Kubernetes cluster simulator with a kubectl console, for browsers and Node.",
-  "keywords": ["kubernetes", "kubectl", "simulator", "education"],
+  "keywords": [
+    "kubernetes",
+    "kubectl",
+    "simulator",
+    "education"
+  ],
   "license": "MIT",
   "author": "CuriouserLabs",
-  "repository": { "type": "git", "url": "git+https://github.com/CuriouserLabs/kube-engine.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CuriouserLabs/kube-engine.git"
+  },
   "homepage": "https://github.com/CuriouserLabs/kube-engine#readme",
   "bugs": "https://github.com/CuriouserLabs/kube-engine/issues",
   "type": "module",
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
     "./package.json": "./package.json"
   },
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "sideEffects": false,
-  "engines": { "node": ">=22" },
-  "publishConfig": { "access": "public" },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
     "build": "npm run clean && tsc -p tsconfig.build.json",
@@ -25,8 +43,12 @@
     "prepack": "npm run build",
     "prepublishOnly": "npm run typecheck && npm test"
   },
-  "dependencies": { "yaml": "^2.9.1" },
-  "allowScripts": { "esbuild": false },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
   "devDependencies": {
     "@types/node": "^26",
     "tsx": "^4.23.16",
